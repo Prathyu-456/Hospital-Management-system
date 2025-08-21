@@ -1,0 +1,66 @@
+PID100110
+Nipa Khatun
+01565
+Female
+10
+Dhaka
+Dr. Anique
+G-304
+Fever
+1000
+
+PID100114
+Rahim
+0144796
+Male
+25
+Badda
+Dr. Anique
+G-304
+Cold
+1000
+
+PID10013
+Rifat
+01457
+Male
+25
+Kuratoli
+Dr. Kazi
+G-304
+Fever
+1000
+
+PID100141
+hema 
+6565798970
+Female
+20
+rfhghj
+Dr. Sonia
+ICU-401
+heart surgery
+150000
+
+PID100154
+chandini
+6878099
+Female
+20
+fthfyguhi
+Dr. Anique
+G-301
+migrain
+10000
+
+PID10015
+leela
+987667
+Female
+90
+hahjlo
+Dr. Shiyam
+ICU-401
+heart 
+300000
+
